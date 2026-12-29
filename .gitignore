@@ -1,0 +1,8 @@
+/*
+!/.gitignore
+!/bin/
+!/fish/
+!/git/
+!/kitty/
+!/nvim/
+!/wayfire/

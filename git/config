@@ -1,0 +1,7 @@
+[user]
+	name = Mission
+	email = mission_wu@outlook.com
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
