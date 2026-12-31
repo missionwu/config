@@ -11,6 +11,8 @@ vim.o.cursorline = true
 vim.o.colorcolumn = "80"
 vim.o.signcolumn = "yes"
 vim.o.shortmess = "ltToOCFI"
+vim.o.cmdheight = 1
+vim.o.laststatus = 2
 
 vim.o.backup = false
 vim.o.swapfile = false
